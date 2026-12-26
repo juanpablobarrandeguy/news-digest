@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from digest import config, editor, fetch, health, llm, render, send, state, summarize, tweets
+from digest import archive, config, editor, fetch, health, llm, render, send, state, summarize, tweets
 
 
 def main() -> int:
@@ -49,7 +49,19 @@ def main() -> int:
         buckets = editor.pick(buckets, llm.call)
     total = sum(len(v) for v in buckets.values())
 
+    # Taken before summarizing: the LLM rewrites headlines, and the seen store
+    # needs the original one to recognise the same story from another outlet.
+    keys = [k for items in buckets.values() for a in items for k in a.state_keys]
+
     buckets = summarize.summarize(buckets)
+
+    # Saved before sending, so a mail failure doesn't lose the day's history.
+    if not config.DRY_RUN:
+        try:
+            archive.save(buckets, now)
+        except OSError as exc:
+            log.warning("could not write the archive: %s", exc)
+            health.warn("No se pudo guardar el historial de hoy.")
 
     tweet_html = tweet_text = ""
     if config.TWEETS_ENABLED and llm.is_enabled():
@@ -67,7 +79,6 @@ def main() -> int:
     send.send(subject, text_body, html_body)
 
     if not config.DRY_RUN:
-        keys = [k for items in buckets.values() for a in items for k in a.state_keys]
         state.save(state.record(seen, keys))
         state.mark_sent(today)
 

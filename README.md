@@ -143,6 +143,18 @@ two things, not five. `TWEETS_ENABLED=0` turns the section off.
 The scoring prompt is told to be harsh, so an empty section is a normal outcome
 and means nothing was worth posting about.
 
+## Daily archive and Sunday video topics
+
+Every run saves the day's stories (title, paragraph, source, link, section) to
+`archive/YYYY-MM-DD.json`, committed next to the state. On Sundays, `weekly.py`
+reads the last seven days of AI and Tech & Data and emails the best 10 topics for
+a video: score, opening line, and a question for you to answer with your own
+opinion. It never suggests the opinion.
+
+It runs right after the digest in the same workflow and sends once per Sunday
+(`state/last_weekly.txt`). To get it on any other day, run the workflow by hand
+with *video_topics* checked.
+
 ## Configuration
 
 Everything lives in `digest/config.py` or is overridable by environment variable.
@@ -166,6 +178,7 @@ Everything lives in `digest/config.py` or is overridable by environment variable
 | `TWEET_LANE` | infra/cloud/AI + AR | What you post about |
 | `TWEET_MIN_SCORE` | `55` | Bar an angle must clear |
 | `TWEET_MAX_ANGLES` | `3` | Ceiling per email |
+| `VIDEO_DAYS` / `VIDEO_MAX_PICKS` | `7` / `10` | Window and ceiling of the Sunday email |
 
 `LLM_PROVIDER=none` skips the model entirely and uses each feed's own description
 as the paragraph. Uglier, but it works with zero API keys.

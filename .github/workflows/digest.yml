@@ -21,6 +21,10 @@ on:
         description: "Send even if today's digest already went out"
         type: boolean
         default: false
+      video_topics:
+        description: "Send the video topics email now, without waiting for Sunday"
+        type: boolean
+        default: false
 
 concurrency:
   group: daily-digest
@@ -67,17 +71,23 @@ jobs:
           TIMEZONE: America/Argentina/Buenos_Aires
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           FORCE: ${{ inputs.force && '1' || '' }}
-        run: python run.py
-
-      - name: Persist seen-URL state
-        if: ${{ !inputs.dry_run }}
+          VIDEO_FORCE: ${{ inputs.video_topics && '1' || '' }}
+        # weekly.py does nothing unless it's Sunday and today's hasn't gone out.
         run: |
-          if [[ -z "$(git status --porcelain state/)" ]]; then
+          python run.py
+          python weekly.py
+
+      # Also runs when an email fails, so the day's archive is never lost.
+      - name: Persist state and archive
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        run: |
+          mkdir -p archive
+          if [[ -z "$(git status --porcelain state/ archive/)" ]]; then
             echo "state unchanged, nothing to commit"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/
-          git commit -m "chore: update seen state [skip ci]"
+          git add state/ archive/
+          git commit -m "chore: update state and archive [skip ci]"
           git push

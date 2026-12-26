@@ -179,6 +179,20 @@ STATE_RETENTION_DAYS = int(os.getenv("STATE_RETENTION_DAYS", "14"))
 # gets there first sends, and the rest see today's date here and stop.
 LAST_SENT_PATH = os.getenv("LAST_SENT_PATH", "state/last_sent.txt")
 
+# One JSON file per day with everything the digest covered.
+ARCHIVE_DIR = os.getenv("ARCHIVE_DIR", "archive")
+
+# --------------------------------------------------------------------------
+# Video topics (weekly.py)
+# --------------------------------------------------------------------------
+# Sunday email with the week's best stories for a video, read from the archive.
+
+VIDEO_SECTIONS = ("ai", "tech")
+VIDEO_DAYS = int(os.getenv("VIDEO_DAYS", "7"))
+VIDEO_MAX_PICKS = int(os.getenv("VIDEO_MAX_PICKS", "10"))
+VIDEO_FORCE = os.getenv("VIDEO_FORCE", "").lower() in ("1", "true", "yes")
+LAST_WEEKLY_PATH = os.getenv("LAST_WEEKLY_PATH", "state/last_weekly.txt")
+
 # --------------------------------------------------------------------------
 # LLM
 # --------------------------------------------------------------------------

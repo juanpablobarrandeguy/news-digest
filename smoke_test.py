@@ -1,13 +1,14 @@
 """Offline smoke test: synthetic feeds through the full pipeline, no network."""
 
 import logging
+import tempfile
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
 import json
 
-from digest import config, editor, fetch, health, render, state, summarize
+from digest import archive, config, editor, fetch, health, render, state, summarize, video
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)-7s %(message)s")
 
@@ -146,5 +147,36 @@ buckets2 = fetch.build_candidates(set(seen2))
 total2 = sum(len(v) for v in buckets2.values())
 assert total2 == 0, f"expected zero repeats, got {total2}"
 print(f"  {len(seen2)} urls remembered, {total2} new stories -> send skipped")
+
+print("\n=== archive and weekly video topics ===")
+config.ARCHIVE_DIR = tempfile.mkdtemp()
+archive.save(buckets, now)
+archive.save({"tech": buckets["tech"][:1]}, now)  # a rerun must not erase the day
+archive.save(buckets, now - timedelta(days=2))    # same stories on another day
+archive.save(buckets, now - timedelta(days=30))   # outside the window
+week = archive.load_recent(now)
+assert len(week) == len(urls), f"expected {len(urls)} archived stories, got {len(week)}"
+assert all(s["day"] == now.date().isoformat() for s in week), "repeat kept from the older day"
+assert {s["section"] for s in week} == {k for k, v in buckets.items() if v}
+
+
+def fake_scores(system, user):
+    return """```json
+{"picks": [{"id": 1, "score": 40, "title": "B", "hook": "h", "question": "q"},
+ {"id": 0, "score": 90, "title": "A", "hook": "<b>h</b>", "question": "q", "url": "https://fake"},
+ {"id": 99, "score": 99}, {"id": "x"}]}
+```"""
+
+
+picks = video.choose(week, fake_scores)
+assert [p.title for p in picks] == ["A", "B"], "bad ids kept or wrong order"
+assert picks[0].url == week[0]["url"], "link did not come from the archive"
+assert "<b>h</b>" not in video.render_html(picks, len(week)), "model text not escaped"
+health.reset()
+fallback = video.choose(week, lambda s, u: "not json at all", limit=3)
+assert len(fallback) == 3 and health.notices(), "scoring failure should degrade with a notice"
+assert "Avisos" in video.render_html(fallback, len(week), health.notices())
+health.reset()
+print(f"  {len(week)} stories archived, {len(picks)} picks")
 
 print("\nALL CHECKS PASSED")
