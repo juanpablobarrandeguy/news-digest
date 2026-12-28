@@ -1,0 +1,178 @@
+[
+ {
+  "title": "OpenAI AI Solves Advanced Millennium Prize Problem",
+  "paragraph": "OpenAI announced that its artificial intelligence model proved a stronger version of the Birch and Swinnerton-Dyer conjecture within six days. A mathematics professor noted that the system formulated two new theoretical frameworks during the process. This milestone highlights the growing capability of AI systems to contribute to complex mathematical research.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+  "section": "ai",
+  "published": "2026-12-27T10:45:24+00:00"
+ },
+ {
+  "title": "Google DeepMind Updates Gemini Security Safeguards",
+  "paragraph": "Google DeepMind has implemented new safeguards and updated usage policies for its Gemini models to prevent them from assisting with encryption attacks. The company noted that AI is increasing the vulnerability of widely used cryptographic methods. This update aligns with broader concerns from cybersecurity agencies regarding the urgency of transitioning to quantum-resistant encryption.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+  "section": "ai",
+  "published": "2026-12-27T18:35:03+00:00"
+ },
+ {
+  "title": "Researchers Demonstrate Poisonless Poisoning Backdoors",
+  "paragraph": "Researchers from Truthful AI and UC Berkeley successfully planted backdoors in language models like Llama-3.1 by modifying user prompts in the training data rather than the answers. A specific trigger phrase could activate the backdoor, evading both conventional content filters and AI safety reviews. This vulnerability exposes a new vector for compromising machine learning models during training.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+  "section": "ai",
+  "published": "2026-12-27T14:19:17+00:00"
+ },
+ {
+  "title": "Anthropic Engineer Confirms Trojan in Claude Desktop",
+  "paragraph": "An Anthropic engineer publicly confirmed the inclusion of a trojan within the Claude Desktop application. The disclosure has prompted discussions within the developer community regarding software supply chain security and internal deployment controls. Further details on the scope and intent of the incident are still emerging.",
+  "source": "Hacker News",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "section": "ai",
+  "published": "2026-12-28T02:32:15+00:00"
+ },
+ {
+  "title": "Nvidia AI Chips Consume 6-9% of EUV Lithography",
+  "paragraph": "Nvidia's advanced AI processors now account for between six and nine percent of global extreme ultraviolet lithography capacity, a significant rise from one percent in 2023. This growth underscores the heavy manufacturing demands scaling modern semiconductor production for artificial intelligence hardware. The expansion strains global fabrication supply chains as demand for high-end chips continues to surge.",
+  "source": "Hacker News",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "section": "ai",
+  "published": "2026-12-27T13:29:24+00:00"
+ },
+ {
+  "title": "Ansible Galaxy Remains Down for Over 24 Hours",
+  "paragraph": "The Ansible Galaxy repository platform has experienced an outage lasting over 24 hours with no estimated time for recovery provided. The disruption affects developers attempting to share and download Ansible collections and roles. Administrators have not yet publicly detailed the root cause of the service interruption.",
+  "source": "Hacker News",
+  "url": "https://status.ansible.community",
+  "section": "tech",
+  "published": "2026-12-28T00:46:43+00:00"
+ },
+ {
+  "title": "JSON Huang: High-Performance GPU JSON Parsing",
+  "paragraph": "Developers have introduced JSON Huang, a new algorithm designed to parse JSON data directly on graphics processing units. By leveraging GPU parallelism, the tool aims to accelerate data ingestion workloads significantly compared to traditional CPU-bound parsers. This approach offers performance improvements for data-heavy pipelines handling large volumes of structured text.",
+  "source": "Hacker News",
+  "url": "http://chunkofcoal.com/posts/gpu-json/",
+  "section": "tech",
+  "published": "2026-12-27T16:51:00+00:00"
+ },
+ {
+  "title": "New Collision Attacks Published Against SHA-512",
+  "paragraph": "Researchers have demonstrated new collision attacks targeting the SHA-512 cryptographic hash function. While practical exploitation remains difficult, the findings challenge long-held assumptions regarding the cryptographic margin of safety for the algorithm. Security experts are evaluating the implications for systems relying on SHA-512 for data integrity and signature verification.",
+  "source": "Hacker News",
+  "url": "https://eprint.iacr.org/2026/3595",
+  "section": "tech",
+  "published": "2026-12-27T11:10:56+00:00"
+ },
+ {
+  "title": "Vodafone Discloses Customer Data Breach",
+  "paragraph": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised limited information concerning some of its customers. The company stated it is investigating the incident and taking steps to secure its networks. The breach highlights ongoing digital security risks facing telecommunications providers.",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "section": "tech",
+  "published": "2026-12-27T17:18:49+00:00"
+ },
+ {
+  "title": "Asahi Linux Progresses to Linux 7.4",
+  "paragraph": "The Asahi Linux project has advanced its implementation to support Linux kernel 7.4 on Apple Silicon hardware. This update brings further hardware enablement and performance refinements for running Linux on ARM-based Macs. The project continues to narrow the gap in feature parity for alternative operating systems on modern Apple architecture.",
+  "source": "Hacker News",
+  "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "section": "tech",
+  "published": "2026-12-27T10:13:54+00:00"
+ },
+ {
+  "title": "U.S. Strike Targets Weapon Accumulation in Cuba",
+  "paragraph": "President Trump stated that a recent U.S. military strike in Cuba targeted a large accumulation of weapons and confirmed that ground troops were not involved. He declined to elaborate on the longer-term strategic objectives of the operation. The strike marks a significant escalation in regional military actions.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+  "section": "world",
+  "published": "2026-12-28T10:27:35+00:00"
+ },
+ {
+  "title": "Taiwan Rejects Trump's Assertion It Is Part of China",
+  "paragraph": "The government of Taiwan formally rejected President Trump's characterization of the island as part of China. The comment arose as the U.S. president expressed opposition to legislation designed to tighten controls on advanced AI chip exports to China. Taipei's response reiterates the sensitivity surrounding diplomatic terminology regarding the region's sovereignty.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+  "section": "world",
+  "published": "2026-12-28T08:31:13+00:00"
+ },
+ {
+  "title": "Serbia Student Movement Wins Presidential Election",
+  "paragraph": "Preliminary data from pollster CRTA indicates that Student List candidate Radomir Saičić secured 83.7% of the vote in Serbia's presidential election. This outcome marks a significant political shift as the student-led movement takes power. The transition reflects widespread public demand for institutional change.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2026-12-28T03:10:33+00:00"
+ },
+ {
+  "title": "Ousted Bangladesh Leader Sheikh Hasina Attempts Return",
+  "paragraph": "Former Bangladesh Prime Minister Sheikh Hasina arrived at a border town after attempting to return from exile in India. Hasina fled the country in 2024 following a student-led revolution and currently faces the death penalty in her home nation. Her party announced the travel attempt as political tensions in the region remain elevated.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+  "section": "world",
+  "published": "2026-12-28T06:39:55+00:00"
+ },
+ {
+  "title": "Singapore Charges Megaspeed in Nvidia Chip Scandal",
+  "paragraph": "Singapore has become the first country to file charges against the firm Megaspeed amid an ongoing investigation into unauthorized Nvidia chip transfers. The company faces scrutiny over alleged smuggling activities and a corporate scandal involving a former executive. The enforcement action highlights growing international oversight on restricted semiconductor supply chains.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2026-12-28T03:37:58+00:00"
+ },
+ {
+  "title": "Ataque militar de Estados Unidos en La Habana",
+  "paragraph": "El gobierno de Estados Unidos ejecutó una ofensiva militar dirigida contra objetivos en La Habana por orden directa de Donald Trump. La intervención genera tensiones diplomáticas y altera la estabilidad geopolítica regional.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
+  "section": "nacional",
+  "published": "2026-12-28T10:38:45+00:00"
+ },
+ {
+  "title": "Preocupación por misil ruso derribado en Finlandia",
+  "paragraph": "Los mandatarios Alexander Stubb y Volodimir Zelenski calificaron como muy grave el incidente tras el derribo de un misil ruso en territorio finlandés. El hecho incrementa la alerta sobre la seguridad en las fronteras europeas.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/america/agencias/2026/12/28/stubb-y-zelenski-consideran-muy-serio-el-incidente-del-misil-ruso-abatido-en-finlandia/",
+  "section": "nacional",
+  "published": "2026-12-28T10:32:05+00:00"
+ },
+ {
+  "title": "Alemania exige a TikTok vender su negocio europeo",
+  "paragraph": "El gobierno alemán estableció un plazo hasta 2027 para que la plataforma y su matriz ByteDance negocien la transferencia del control de sus operaciones en Europa. La medida se suma a las recientes sanciones económicas aplicadas desde Bruselas.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/tecno/2026/12/28/alemania-da-plazo-hasta-2027-a-tiktok-para-negociar-la-venta-del-control-de-su-negocio-europeo/",
+  "section": "nacional",
+  "published": "2026-12-28T10:39:46+00:00"
+ },
+ {
+  "title": "Implicancias de la ley SB 8 en Texas para migrantes",
+  "paragraph": "La normativa exige a los sheriffs texanos establecer convenios formales con el Servicio de Inmigración y Control de Aduanas antes de diciembre. Esto modifica los procedimientos migratorios locales de cara a la gestión de la gobernadora electa Hinojosa.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/estados-unidos/texas/los-plazos-de-la-ley-sb-8-en-texas-y-que-podria-cambiar-para-los-migrantes-y-el-ice-con-la-nid28122026/",
+  "section": "nacional",
+  "published": "2026-12-28T10:33:00+00:00"
+ },
+ {
+  "title": "Moderación del absentismo laboral en verano",
+  "paragraph": "El índice de ausentismo laboral descendió al 6,9 por ciento durante la temporada estival, registrando un promedio de 1,57 millones de ausencias diarias. Esta baja representa un alivio temporal para la productividad y la gestión empresaria.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/espana/agencias/2026/12/28/el-absentismo-laboral-se-modera-al-69-en-verano-con-157-millones-de-ausencias-diarias/",
+  "section": "nacional",
+  "published": "2026-12-28T10:33:28+00:00"
+ },
+ {
+  "title": "Cruce político en Buenos Aires por boleto de subte",
+  "paragraph": "El senador Mariano Recalde propuso implementar la gratuidad del servicio de subterráneos financiada por la administración porteña. El jefe de Gobierno, Jorge Macri, rechazó la iniciativa argumentando que no es viable y cuestionó las políticas kirchneristas.",
+  "source": "Perfil",
+  "url": "https://www.perfil.com/politica/recalde-propuso-que-el-subte-sea-gratis-en-la-ciudad-y-jorge-macri-lo-cruzo-ya-no-venden-espejitos-de-colores-a-nadie-aPNMK7p7K4Wp",
+  "section": "caba",
+  "published": "2026-12-28T04:01:10+00:00"
+ },
+ {
+  "title": "Incertidumbre en un colegio de Recoleta tras derrumbe",
+  "paragraph": "Las autoridades del establecimiento Nuevo Guido Spano confirmaron el inicio del ciclo lectivo para 2027 tras el desprendimiento parcial de una pared. Aún persisten dudas sobre la disponibilidad y seguridad de la infraestructura edilicia.",
+  "source": "La Nación Sociedad",
+  "url": "https://www.lanacion.com.ar/sociedad/recoleta-definen-que-pasara-en-2027-con-las-clases-en-el-historico-colegio-que-sufrio-el-nid27122026/",
+  "section": "caba",
+  "published": "2026-12-27T17:52:11+00:00"
+ }
+]
