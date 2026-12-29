@@ -1,0 +1,194 @@
+[
+ {
+  "title": "OpenAI's Codex Cloud adds browser-based iOS app previews",
+  "paragraph": "OpenAI has introduced a feature in Codex Cloud that allows users to develop and test iOS apps directly within a browser without local Xcode setup. The tool provides interactive previews on desktop and mobile for paid subscribers, though final deployment still requires a Mac. This update lowers the barrier for initial mobile application prototyping.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+  "section": "ai",
+  "published": "2026-12-29T09:35:14+00:00"
+ },
+ {
+  "title": "Anthropic halts device verification test in Claude apps",
+  "paragraph": "Anthropic disabled a device verification module in its desktop application following user complaints about hidden background activity. The module executed numerous system queries and tracked input devices to identify account farms during a test phase. The company stated the telemetry was intended for security purposes rather than reading user conversations.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+  "section": "ai",
+  "published": "2026-12-28T15:38:17+00:00"
+ },
+ {
+  "title": "Microsoft tests decentralized AI coding agent teams",
+  "paragraph": "Microsoft researchers evaluated an autonomous coding framework where AI agents dynamically recruit teammates as needed rather than following a hierarchical structure. The decentralized approach improved test success rates while reducing operational costs compared to fixed team setups. This suggests flexible task delegation can enhance the efficiency of multi-agent software engineering.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+  "section": "ai",
+  "published": "2026-12-29T10:16:13+00:00"
+ },
+ {
+  "title": "New benchmark highlights impact of prompt clarity on AI",
+  "paragraph": "A new benchmark evaluating AI coding models with minimal instructions found that even top-performing models struggle with vague prompts. Providing more precise task descriptions significantly increased the rate of correct solutions. The findings emphasize that human prompt specificity remains a major bottleneck for AI software engineering.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+  "section": "ai",
+  "published": "2026-12-28T18:41:12+00:00"
+ },
+ {
+  "title": "Trump allows AI export control bill to become law",
+  "paragraph": "President Donald Trump announced he will not sign a legislative bill restricting exports of advanced AI chips to China, but will permit it to become law without his signature. He criticized the legislation on social media as misguided and potentially damaging to diplomatic relations with Beijing. The bill establishes stricter federal controls on domestic technology shipments abroad.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "section": "ai",
+  "published": "2026-12-28T15:13:10+00:00"
+ },
+ {
+  "title": "Major security breach hits Ansible's official registry",
+  "paragraph": "The official registry for Ansible automation content experienced a significant security breach. Unauthorized access to the platform raises potential supply chain risks for organizations deploying affected automation modules. Maintainers are currently investigating the scope of the compromise.",
+  "source": "Hacker News",
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "section": "tech",
+  "published": "2026-12-28T17:00:54+00:00"
+ },
+ {
+  "title": "Springer Nature websites offline following cyberattack",
+  "paragraph": "Academic publisher Springer Nature kept several platforms, including Nature and BioMed Central, offline for days following a cyberattack detected around Christmas. The company proactively suspended affected systems to investigate the security incident. Ongoing outages have disrupted access to scientific journals and databases.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+  "section": "tech",
+  "published": "2026-12-28T15:46:39+00:00"
+ },
+ {
+  "title": "Linux man-pages project loses maintenance due to funding",
+  "paragraph": "The essential Linux man-pages project has ceased active maintenance as a result of ongoing funding shortages. The documentation resource relies on consistent financial and operational support to track kernel updates and utility changes. This lapse impacts a foundational reference used across the open-source ecosystem.",
+  "source": "Hacker News",
+  "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "section": "tech",
+  "published": "2026-12-28T20:16:25+00:00"
+ },
+ {
+  "title": "Original source code of the Morris Worm recovered",
+  "paragraph": "The original source code of the Morris Worm has been successfully recovered 38 years after the historic malware disrupted the early internet. The recovery preserves a foundational artifact of cybersecurity history for technical analysis. Researchers can now examine the exact implementation details of the 1988 incident.",
+  "source": "Hacker News",
+  "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "section": "tech",
+  "published": "2026-12-28T22:13:22+00:00"
+ },
+ {
+  "title": "Insights published on DeepSeek engineering practices",
+  "paragraph": "Recent reporting has highlighted the internal methodologies and architectural strategies utilized by engineering teams at DeepSeek. The overview details how the organization scales its infrastructure and trains large models efficiently. These disclosures offer rare visibility into the operational practices of competitive AI labs.",
+  "source": "Hacker News",
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "section": "tech",
+  "published": "2026-12-28T19:51:59+00:00"
+ },
+ {
+  "title": "U.S. strikes Cuban military installation amid tensions",
+  "paragraph": "United States military forces struck a Cuban military installation, representing a major escalation in pressure against the Cuban government. President Trump claimed the action was a response to a direct threat, while Cuban authorities denied any danger and pledged to defend their sovereignty. The confrontation heightens diplomatic hostilities between the two nations.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+  "section": "world",
+  "published": "2026-12-29T07:41:30+00:00"
+ },
+ {
+  "title": "Hezbollah rebuilds using arms from fallen Assad regime",
+  "paragraph": "An investigative report revealed that Hezbollah utilized military equipment left behind by the collapsed regime of Bashar al-Assad in Syria to reconstitute its forces. The fall of the Syrian government had initially been viewed as a strategic setback for the militant group and its Iranian backers. Instead, the remnants of the regime's arsenals provided an immediate source of military supply.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+  "section": "world",
+  "published": "2026-12-29T10:04:29+00:00"
+ },
+ {
+  "title": "Ukraine Strikes Isolate Russian-Held Crimea",
+  "paragraph": "Ukrainian military strikes against transport links connecting Russia to the occupied Crimean Peninsula have severely disrupted logistics and destabilized the region's inhabitants. These targeted attacks form a key part of Kyiv's strategy to weaken Russia's supply lines and military positioning in occupied territories. Disrupting these routes complicates Moscow's ability to maintain its forces and exerts ongoing pressure on the occupied peninsula.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+  "section": "world",
+  "published": "2026-12-29T10:01:46+00:00"
+ },
+ {
+  "title": "China Weighs Response to U.S. Tech Controls",
+  "paragraph": "A former Chinese envoy to the United States stated that Beijing is likely to push back against recent American export-control bills while simultaneously attempting to maintain bilateral stability. This balancing act reflects China's broader effort to counter technological restrictions without entirely severing diplomatic and economic engagement with Washington. How Beijing navigates these restrictions will heavily influence future great-power tech competition and global supply chains.",
+  "source": "NPR World",
+  "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+  "section": "world",
+  "published": "2026-12-29T10:00:00+00:00"
+ },
+ {
+  "title": "Sex Contracts Scandal Roils Colombian Politics",
+  "paragraph": "Colombian President Gustavo Petro has denied allegations that his administration exchanged government jobs for sexual favors amid a widening political scandal. The accusations emerge as conservative political factions increasingly target opposition figures and critical journalists. This controversy threatens to destabilize the current administration and heightens broader political polarization within the country.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
+  "section": "world",
+  "published": "2026-12-29T10:00:56+00:00"
+ },
+ {
+  "title": "Inundaciones y evacuados por El Niño",
+  "paragraph": "Las intensas precipitaciones asociadas al fenómeno climático de El Niño provocaron la crecida de los cauces de agua y afectaron a unas setenta ciudades en al menos siete provincias argentinas. Como consecuencia, miles de personas debieron ser evacuadas tras perder sus pertenencias, mientras funcionarios nacionales recorren las regiones más castigadas para evaluar los daños.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/sociedad/2026/12/27/miles-de-evacuados-70-ciudades-afectadas-y-el-agua-que-sigue-subiendo-la-situacion-de-las-provincias-por-el-nino/",
+  "section": "nacional",
+  "published": "2026-12-29T10:37:47+00:00"
+ },
+ {
+  "title": "Conflicto político por fondos para inundados",
+  "paragraph": "La asistencia a las provincias afectadas por las inundaciones generó un cruce político entre el oficialismo y la oposición legislativa. Mientras la Agencia Federal de Emergencias contabiliza miles de afectados y el Gobierno giró una asistencia inicial, legisladores de Unión por la Patria exigen la asignación de una partida presupuestaria multimillonaria para los distritos anegados.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/politica/2026/12/26/se-abre-un-conflicto-politico-por-el-nino-la-oposicion-reclama-fondos-millonarios-y-el-gobierno-monitorea-la-situacion-en-las-provincias/",
+  "section": "nacional",
+  "published": "2026-12-29T10:39:54+00:00"
+ },
+ {
+  "title": "Proyectos legislativos y estrategia electoral",
+  "paragraph": "El Poder Ejecutivo prepara nuevas iniciativas parlamentarias, como la Ley Malvinas y acuerdos bilaterales, antes de los próximos comicios. En paralelo, el oficialismo proyecta una ampliación significativa de su representación en el Congreso para el período posterior a octubre, apostando a fortalecer su base parlamentaria.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/politica/2026/12/27/la-ultima-reforma-que-milei-prepara-antes-de-las-elecciones-y-el-congreso-violeta-que-podria-conseguir-en-2027/",
+  "section": "nacional",
+  "published": "2026-12-29T10:39:18+00:00"
+ },
+ {
+  "title": "Aumento de jubilaciones de Anses para enero",
+  "paragraph": "Los haberes previsionales abonados por la Anses tendrán un incremento del 1,52% en el primer mes del año, en sintonía con el último índice de inflación informado por el Indec. Esta actualización define los nuevos montos que percibirán los jubilados y pensionados según la normativa vigente de movilidad.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+  "section": "nacional",
+  "published": "2026-12-29T10:30:09+00:00"
+ },
+ {
+  "title": "Actualización de la Asignación Universal por Hijo",
+  "paragraph": "La Asignación Universal por Hijo experimentará un ajuste del 1,52% a partir de enero, replicando la variación inflacionaria oficial. Este incremento modifica los montos de la asistencia económica destinada a proteger los ingresos de los sectores vulnerables con menores a cargo.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
+  "section": "nacional",
+  "published": "2026-12-29T10:30:10+00:00"
+ },
+ {
+  "title": "Aumento de la pobreza en la Ciudad de Buenos Aires",
+  "paragraph": "La pobreza en el distrito porteño trepó al 18,4% durante el tercer trimestre, afectando a más de medio millón de habitantes. El impacto recae con mayor intensidad en la zona sur y en los hogares con niños, donde más del treinta por ciento de los menores de 17 años se encuentra en situación de pobreza.",
+  "source": "Ámbito",
+  "url": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+  "section": "caba",
+  "published": "2026-12-29T03:09:09+00:00"
+ },
+ {
+  "title": "Recesión económica en la Ciudad de Buenos Aires",
+  "paragraph": "La actividad económica porteña registró una contracción interanual del 2,5% en el tercer trimestre, acumulando caídas consecutivas que la sitúan en una situación de recesión técnica. El retroceso estuvo impulsado principalmente por el desempeña adverso del sector de intermediación financiera.",
+  "source": "Ámbito",
+  "url": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444",
+  "section": "caba",
+  "published": "2026-12-29T03:07:11+00:00"
+ },
+ {
+  "title": "Guía de piletas y parques públicos en CABA",
+  "paragraph": "El gobierno porteño difundió el cronograma y la ubicación de los parques y polideportivos habilitados con piletas públicas para la temporada estival. La iniciativa detalla los horarios de funcionamiento y las condiciones de acceso para los vecinos durante el mes de enero.",
+  "source": "La Nación Sociedad",
+  "url": "https://www.lanacion.com.ar/sociedad/parques-con-piletas-publicas-en-caba-el-listado-completo-para-el-verano-2027-nid23122026/",
+  "section": "caba",
+  "published": "2026-12-29T10:27:44+00:00"
+ },
+ {
+  "title": "Balance del Bajo Puente Bosch en CABA",
+  "paragraph": "Se cumplió el primer aniversario de la habilitación del Bajo Puente Bosch, una megaobra vial que moviliza miles de vehículos diarios y optimiza la conectividad en la zona sur de la Ciudad de Buenos Aires. La infraestructura mejoró significativamente los tiempos de traslado y la integración urbana entre la traza ribereña y los distintos barrios.",
+  "source": "La Nación Sociedad",
+  "url": "https://www.lanacion.com.ar/sociedad/1400-toneladas-de-hormigon-y-7000-autos-por-dia-el-primer-aniversario-de-la-megaobra-que-mejoro-la-nid17122026/",
+  "section": "caba",
+  "published": "2026-12-29T10:28:19+00:00"
+ }
+]
