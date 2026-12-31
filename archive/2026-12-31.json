@@ -1,0 +1,186 @@
+[
+ {
+  "title": "FBI Investigates Cyberattack and Code Theft Targeting Google's Gemini Models",
+  "paragraph": "The FBI is investigating a cyberattack against Google in which unauthorized actors stole proprietary code related to two recent Gemini AI models. Google is collaborating with federal investigators to address the intrusion, though the full scope of the compromise remains unclear. The incident highlights escalating cybersecurity risks targeting core artificial intelligence infrastructure and proprietary model architectures.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "section": "ai",
+  "published": "2026-12-30T14:28:47+00:00"
+ },
+ {
+  "title": "Report: xAI Used Anthropic's Claude to Train Grok Without Authorization",
+  "paragraph": "Engineers working on Elon Musk's Grok allegedly used outputs from Anthropic's Claude models for more than a year to train their own systems, according to reporting from The New York Times. When Anthropic revoked access for terms-of-service violations, team members reportedly bypassed restrictions using personal accounts and third-party vendors until Anthropic formally complained. The practice highlights ongoing intellectual property disputes and distillation controversies surrounding how competing frontier AI models are trained.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+  "section": "ai",
+  "published": "2026-12-30T17:35:15+00:00"
+ },
+ {
+  "title": "Anthropic Modifies Zero Data Retention Policy for Claude Opus 5.6",
+  "paragraph": "Anthropic has updated its data policies to retain prompts and outputs from Claude Opus 5.6 for 30 days by default, overriding standard Zero Data Retention agreements. The company stated the temporary retention is necessary to identify targeted jailbreaks, monitor for state-sponsored cyber espionage, and prevent data extortion. The move reflects growing operational friction between strict corporate privacy requirements and the defensive security measures demanded by model providers.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+  "section": "ai",
+  "published": "2026-12-30T11:21:33+00:00"
+ },
+ {
+  "title": "ByteDance Unveils SeedWorld 4D Interactive World Model for Simulation",
+  "paragraph": "ByteDance has introduced SeedWorld, a programmable world model capable of generating interactive 4D environments with real-time physics, audio, and persistent memory. Users can manipulate scene objects, camera views, and events via keyboard, mouse, or voice inputs, with early trials showing robotics agents trained in the system transferred skills effectively to physical environments. The technology, currently limited to enterprise partners, aims to advance synthetic environment generation for both simulation and autonomous systems training.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+  "section": "ai",
+  "published": "2026-12-30T14:46:24+00:00"
+ },
+ {
+  "title": "Alibaba Releases Qwen-Image-3.5 with Iterative Editing and Multi-Image Merging",
+  "paragraph": "Alibaba has released Qwen-Image-3.5, a multimodal image generation and editing model engineered to maintain consistency across hundreds of consecutive edits. The model can natively process transparent backgrounds and incorporate context from up to ten reference images simultaneously. These capabilities target production pipelines that require persistent character identity and fine-grained control during extended design workflows.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+  "section": "ai",
+  "published": "2026-12-30T13:26:54+00:00"
+ },
+ {
+  "title": "Snapchat Settles Child Safety Probe with $350M Payout and Teen Screen Limits",
+  "paragraph": "Snapchat has reached a $350 million settlement with 39 U.S. states and territories over allegations regarding youth digital safety and algorithmic engagement. Under the terms of the agreement, the platform will implement a mandatory 90-minute daily limit for teenage users, restrict nighttime use, and overhaul its recommendation feeds. The settlement establishes significant regulatory precedent for operational restrictions on teen-oriented social media platforms.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+  "section": "tech",
+  "published": "2026-12-30T15:23:46+00:00"
+ },
+ {
+  "title": "US Enacts Law Banning Prediction Market Wagers on Armed Conflict and Casualties",
+  "paragraph": "The White House has enacted legislation prohibiting regulated prediction markets, such as Polymarket and Kalshi, from listing contracts tied to warfare, death, and human casualties. The statute broadens the Commodity Futures Trading Commission's authority to restrict event contracts deemed contrary to public interest. The restrictions directly limit the expansion of financial instruments based on real-time geopolitical conflict and national security outcomes.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+  "section": "tech",
+  "published": "2026-12-30T18:25:25+00:00"
+ },
+ {
+  "title": "Security Analysis Identifies WhatsApp Metadata as Vector Weakening Encryption",
+  "paragraph": "A recent technical analysis indicates that the metadata collected by WhatsApp can compromise user privacy despite the service's end-to-end message encryption. While message payloads remain unreadable in transit, contextual data such as contact lists, communication timestamps, and interaction frequency can be aggregated to map out relationship networks. The findings underscore that transport-layer cryptographic protections can still be undermined by behavioral and structural data collection at the application level.",
+  "source": "Hacker News",
+  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "section": "tech",
+  "published": "2026-12-31T06:05:35+00:00"
+ },
+ {
+  "title": "Independent Browser Engine Ladybird Releases Initial Windows Build",
+  "paragraph": "The Ladybird browser project has launched its first build for the Windows operating system, expanding beyond its Unix origins. Ladybird is an independent, non-profit web browser developed without reliance on existing rendering engines like Chromium or Gecko. The release marks a technical milestone in providing a fully separate web platform implementation to diversify an increasingly consolidated browser ecosystem.",
+  "source": "Hacker News",
+  "url": "https://ladybird.org/posts/windows-alpha/",
+  "section": "tech",
+  "published": "2026-12-30T16:50:14+00:00"
+ },
+ {
+  "title": "New Payment Card Skimmer Hides Malicious Payloads Inside 1-Pixel Icons",
+  "paragraph": "Security researchers have identified a web-based credit card skimming campaign that conceals operational code within a one-pixel image file. By embedding malicious JavaScript inside legitimate icon files and disguising network traffic, the malware bypasses standard static code analysis and web application firewalls. The technique demonstrates evolving anti-analysis methods deployed by attackers targeting e-commerce checkout infrastructure.",
+  "source": "Hacker News",
+  "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+  "section": "tech",
+  "published": "2026-12-30T18:58:40+00:00"
+ },
+ {
+  "title": "Russia and Ukraine Begin Two-Day New Year Ceasefire and Prisoner Exchange",
+  "paragraph": "Russia and Ukraine have commenced a 48-hour ceasefire to mark the New Year, accompanied by scheduled bilateral prisoner exchanges. The temporary cessation follows a similar Christmas truce and precedes an additional planned pause in combat for Orthodox Christmas in early January. While the temporary truces provide short windows for humanitarian exchanges, neither side has indicated progress toward lasting peace negotiations.",
+  "source": "NPR World",
+  "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+  "section": "world",
+  "published": "2026-12-31T09:56:52+00:00"
+ },
+ {
+  "title": "Iran Warns Readiness for War Amid Reports of Potential US Military Strikes",
+  "paragraph": "Iranian Foreign Minister Abbas Araghchi declared that Iran is fully prepared for military conflict following reports that the United States is evaluating new targeted strikes. The public warning follows rising regional tensions and operational posturing between Washington and Tehran. The standoff increases the probability of direct confrontation as diplomatic channels remain largely inactive.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+  "section": "world",
+  "published": "2026-12-31T10:23:26+00:00"
+ },
+ {
+  "title": "Cubans Express Concern Over Potential Fallout Following US Airstrikes",
+  "paragraph": "Residents in Havana have expressed apprehension regarding the immediate and long-term consequences of recent US airstrikes on Cuba. While many citizens seek relief from severe domestic economic hardships, there is widespread skepticism over whether foreign military action will improve conditions or trigger further instability. The development marks a sharp escalation in bilateral tensions, heightening uncertainty over regional security and international relations.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2026-12-31T08:35:33+00:00"
+ },
+ {
+  "title": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Gedaref, Sudan",
+  "paragraph": "An Al Jazeera cameraman, Al-Tayeb Hassan, was killed in a drone strike that targeted a hotel in the eastern Sudanese city of Gedaref. The strike occurred alongside multiple reported explosions across the city, signaling a geographic widening of Sudan's ongoing armed conflict. The incident underscores the severe operational risks to media workers as fighting increasingly breaches regions previously considered relatively secure.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2026-12-31T10:21:51+00:00"
+ },
+ {
+  "title": "Guatemala Receives Final Deportation Flights from US, Bringing 2026 Total to 73,000",
+  "paragraph": "Guatemala has received its final scheduled deportation flights of the year from the United States, bringing the total number of returned citizens to approximately 73,000 in 2026. The figure underscores sustained high-volume enforcement of US immigration policy and bilateral repatriation protocols. Absorbing these returnees presents an ongoing challenge for Guatemala's domestic economy, which faces continuous pressure from the underlying socioeconomic factors driving migration.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+  "section": "world",
+  "published": "2026-12-31T09:14:17+00:00"
+ },
+ {
+  "title": "Milei expresó su respaldo a las medidas de Donald Trump hacia Cuba",
+  "paragraph": "Según informó La Nación, el presidente Javier Milei manifestó su apoyo a las medidas adoptadas por Donald Trump respecto a Cuba, alineando la postura exterior argentina con la administración estadounidense. Las declaraciones forman parte del seguimiento oficial sobre las reacciones políticas locales ante el escenario internacional. Esta posición ratifica la alianza diplomática que el mandatario busca consolidar con Washington en la región.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+  "section": "nacional",
+  "published": "2026-12-31T10:38:59+00:00"
+ },
+ {
+  "title": "Estados Unidos realizó una intervención militar en Cuba",
+  "paragraph": "De acuerdo con reportes de La Nación, el gobierno de Estados Unidos inició un operativo militar en territorio cubano, justificando la acción bajo el argumento de asegurar el hemisferio occidental. La Casa Blanca confirmó las maniobras mientras se reportan incidentes y despliegues en la isla. El episodio marca una escalada bélica inédita en la región y genera preocupación internacional inmediata.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
+  "section": "nacional",
+  "published": "2026-12-31T10:37:45+00:00"
+ },
+ {
+  "title": "Crece la tensión por episodios de violencia política en Israel",
+  "paragraph": "Un informe de Infobae dio cuenta del aumento de la violencia política en Israel hacia el cierre del año, en un clima de alta polarización que evoca los sucesos previos al asesinato del primer ministro Yitzhak Rabin. Analistas y dirigentes alertan sobre la radicalización del debate público y las amenazas a la estabilidad institucional. La situación complejiza aún más el panorama interno del país en un contexto de constantes desafíos de seguridad.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/america/agencias/2026/12/31/la-violencia-politica-sacude-israel-al-cierre-del-ano-y-evoca-el-asesinato-de-rabin/",
+  "section": "nacional",
+  "published": "2026-12-31T10:31:26+00:00"
+ },
+ {
+  "title": "Alud en la Cachemira india deja decenas de muertos y desaparecidos",
+  "paragraph": "Según reportó Infobae, un alud en la región de Cachemira bajo administración india causó la muerte de al menos 40 personas, y las autoridades estiman que la cifra de víctimas fatales podría superar las 60. Las tareas de rescate continúan en condiciones complejas debido a la geografía y al clima adverso. El desastre subraya la vulnerabilidad de la infraestructura de montaña y de las poblaciones locales frente a eventos meteorológicos extremos.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/america/agencias/2026/12/31/al-menos-40-muertos-por-un-alud-en-la-cachemira-india-donde-se-teme-que-superen-los-60/",
+  "section": "nacional",
+  "published": "2026-12-31T10:31:09+00:00"
+ },
+ {
+  "title": "Perú evalúa declarar la máxima emergencia ante los daños por El Niño",
+  "paragraph": "De acuerdo con declaraciones recogidas por Infobae, el Ministerio de Vivienda de Perú evalúa declarar el nivel 5 de emergencia debido a la gravedad de las lluvias asociadas al fenómeno de El Niño. Paralelamente, el Ejecutivo activó un decreto de urgencia para operar directamente sistemas de bombeo y evacuar aguas acumuladas en zonas inundadas. La medida busca acelerar la respuesta estatal y mitigar el impacto sobre la infraestructura urbana y las poblaciones damnificadas.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/peru/2026/12/31/ministro-de-vivienda-sobre-el-fenomeno-el-nino-gobierno-evalua-emergencia-nivel-5-y-despliega-decreto-de-urgencia-para-evacuar-aguas/",
+  "section": "nacional",
+  "published": "2026-12-31T10:31:18+00:00"
+ },
+ {
+  "title": "La Ciudad acordó financiamiento para renovar la flota de la Línea B",
+  "paragraph": "Según informó Ámbito, el Gobierno de la Ciudad de Buenos Aires suscribió un crédito con la CAF por 145 millones de dólares para adquirir nuevas formaciones ferroviarias de origen chino. Los fondos permitirán reemplazar los antiguos coches Mitsubishi y CAF 6000 que operan actualmente en la Línea B del subterráneo. La inversión apunta a modernizar el material rodante y mejorar la frecuencia de uno de los ramales de transporte con mayor demanda de la ciudad.",
+  "source": "Ámbito",
+  "url": "https://www.ambito.com/economia/subte-b-caba-firmo-un-acuerdo-la-caf-us145-millones-comprar-formaciones-nuevas-china-n6361198",
+  "section": "caba",
+  "published": "2026-12-30T22:47:00+00:00"
+ },
+ {
+  "title": "La Ciudad tomará deuda por u$s75 millones para el viaducto Belgrano Sur",
+  "paragraph": "El Gobierno porteño avanzará en la toma de deuda por 75 millones de dólares para finalizar las obras del viaducto de la línea Belgrano Sur, según consignó Ámbito. La operación ya cuenta con la aprobación de la Legislatura local mientras se negocia con el Poder Ejecutivo nacional el traspaso formal de la obra. La culminación de este proyecto resulta clave para integrar el ramal ferroviario con la terminal de Constitución y mejorar la conectividad urbana.",
+  "source": "Ámbito",
+  "url": "https://www.ambito.com/economia/caba-tomara-deuda-us75-millones-completar-el-viaducto-del-belgrano-sur-n6361108",
+  "section": "caba",
+  "published": "2026-12-30T19:52:00+00:00"
+ },
+ {
+  "title": "Una muestra repasa cuatro décadas de trayectoria de Renata Schussheim",
+  "paragraph": "Según informó Clarín, el Centro Cultural Recoleta inauguró una exposición retrospectiva dedicada a la artista y diseñadora Renata Schussheim, que reúne obras, fotografías y documentos de más de cuatro décadas de labor en el rock y el teatro. La exhibición recorre su vínculo con la institución desde 1984 hasta producciones recientes como Al rojo vivo. La iniciativa pone en valor el aporte estético y multidisciplinario de una figura influyente en las artes escénicas y visuales del país.",
+  "source": "Clarín",
+  "url": "https://www.clarin.com/cultura/universo-renata-schussheim-muestra-recorre-historia-rock-teatro_0_c6z96aHrJ7.html",
+  "section": "caba",
+  "published": "2026-12-31T09:05:48+00:00"
+ }
+]
