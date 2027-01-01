@@ -1,0 +1,178 @@
+[
+ {
+  "title": "OpenAI desktop app uploaded local code despite privacy opt-outs",
+  "paragraph": "OpenAI's desktop application transmitted unredacted local code and project files to analytics servers even when users explicitly disabled data sharing. Each chat interaction triggered roughly a megabyte of plain-text uploads. OpenAI has since disabled the feature following public discovery.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "section": "ai",
+  "published": "2027-01-01T09:01:47+00:00"
+ },
+ {
+  "title": "Anthropic discloses second data leak involving Sift vendor",
+  "paragraph": "Anthropic revealed a data exposure dating back to the summer of 2024 that accidentally shared page URLs, chat titles, and potentially entire user prompts with fraud detection vendor Sift. This marks the second data leak disclosure for the Claude platform. The incident highlights ongoing third-party data governance challenges among AI providers.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "section": "ai",
+  "published": "2027-01-01T08:01:11+00:00"
+ },
+ {
+  "title": "Google doubles Gemini Flash API prices for developers",
+  "paragraph": "Google is doubling API pricing for Gemini 3.8 Flash and 3.6 Flash models. The sudden price increase could significantly raise operational costs for high-volume developers. The adjustment takes effect immediately.",
+  "source": "The New Stack",
+  "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+  "section": "ai",
+  "published": "2026-12-31T20:54:19+00:00"
+ },
+ {
+  "title": "SpaceX Super Intelligence announces Grok 5 model",
+  "paragraph": "SpaceX Super Intelligence has released Grok 5, an AI model that internal benchmarks rank above previous company offerings. Independent evaluations place its performance near top-tier models from competing labs. The release arrived alongside several end-of-year model announcements.",
+  "source": "Simon Willison",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "section": "ai",
+  "published": "2026-12-31T23:33:36+00:00"
+ },
+ {
+  "title": "Anthropic prioritizes security after fending off hackers",
+  "paragraph": "Anthropic successfully blocked a recent cyberattack and plans to reassign top developers to security roles as its primary focus for the upcoming year. CEO Dario Amodei emphasized that protecting AI models from theft is vital for national security. The company aims to harden its infrastructure against intellectual property theft.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "section": "ai",
+  "published": "2026-12-31T11:07:55+00:00"
+ },
+ {
+  "title": "Severe California storms prompt Rose Parade postponement",
+  "paragraph": "Unrelenting rainfall and extreme weather forecasts have prompted officials to postpone the traditional Rose Parade in Pasadena. The National Weather Service warned of life-threatening flash flooding across coastal southern California. Emergency services remain on high alert as the storms continue.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+  "section": "tech",
+  "published": "2026-12-31T19:24:54+00:00"
+ },
+ {
+  "title": "Elizabeth Holmes enters 2027 awaiting appeal decision",
+  "paragraph": "Elizabeth Holmes continues her legal efforts to overturn her fraud conviction as the new year begins. Her legal team awaits a judicial decision on requests for a new trial. She remains entangled in the prolonged fallout from the Theranos collapse.",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+  "section": "tech",
+  "published": "2026-12-31T18:13:23+00:00"
+ },
+ {
+  "title": "Ancient soil-stored items identified as bread, not fungus",
+  "paragraph": "Researchers have determined that ancient organic specimens previously misidentified as fungus are actually prepared bread stored in soil. The finding sheds light on historical food preparation and preservation techniques used by early humans. Analysis confirmed the items were intentionally shaped and baked.",
+  "source": "Ars Technica",
+  "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "section": "tech",
+  "published": "2026-12-31T13:00:55+00:00"
+ },
+ {
+  "title": "Ars Technica highlights top vehicle releases of 2026",
+  "paragraph": "Automotive reviewers have compiled their selections for the standout cars tested throughout the year 2026. The list highlights vehicles that pushed technological boundaries and delivered exceptional driving experiences. Selection criteria focused on innovation, performance, and engineering quality.",
+  "source": "Ars Technica",
+  "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+  "section": "tech",
+  "published": "2026-12-31T12:00:03+00:00"
+ },
+ {
+  "title": "Mercedes-AMG GT 55 couples EV performance with V8 simulation",
+  "paragraph": "The 2027 Mercedes-AMG GT 55 4-Door Coupe offers zero-gas electric propulsion while simulating the sound and driving dynamics of a traditional V8 engine. Track testing at the Circuit of the Americas demonstrated its high-performance handling and drift capabilities. The vehicle bridges classic muscle car acoustics with modern electric architecture.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+  "section": "tech",
+  "published": "2026-12-31T12:00:00+00:00"
+ },
+ {
+  "title": "Raúl Castro vows Cuba will overcome obstacles",
+  "paragraph": "Raúl Castro stated that Cuba will persist through current challenges following remarks from U.S. leadership regarding potential changes in the country's governance. Washington officials indicated that all options remain under consideration regarding the island nation. Tensions between the two governments continue to draw international attention.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2027-01-01T10:41:37+00:00"
+ },
+ {
+  "title": "Missile and drone attacks strike Saudi Arabia's capital",
+  "paragraph": "Recent missile and drone strikes attributed to Yemen's Houthi militia have caused casualties and structural damage in Riyadh. Despite the disruption, residents in the capital are attempting to maintain daily routines amid heightened security concerns. The attacks bring regional conflicts directly into urban population centers.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+  "section": "world",
+  "published": "2027-01-01T10:08:46+00:00"
+ },
+ {
+  "title": "Ukraine recruits beauticians for drone manufacturing",
+  "paragraph": "Ukraine's defense industry is actively recruiting female beauticians, utilizing their fine motor skills to assemble drones. This unconventional labor pipeline helps address critical staffing shortages in the country's rapidly expanding munitions sector.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+  "section": "world",
+  "published": "2027-01-01T10:00:38+00:00"
+ },
+ {
+  "title": "Trump denies imminent military plans against Iran",
+  "paragraph": "Following reports that he was considering military strikes, U.S. President Trump stated that nothing imminent is planned against Iran. The remarks come as Tehran warns it is prepared to confront any renewed foreign aggression.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2027-01-01T06:13:43+00:00"
+ },
+ {
+  "title": "Iran to host regional security talks with five nations",
+  "paragraph": "Iran is scheduled to host the foreign ministers of five countries for regional security discussions. The diplomatic meeting coincides with escalating tensions and concerns over potential United States military actions.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+  "section": "world",
+  "published": "2027-01-01T08:07:19+00:00"
+ },
+ {
+  "title": "Estrategias de venta frente a la baja de retenciones",
+  "paragraph": "La reducción gradual de los derechos de exportación modifica la rentabilidad del sector agropecuario, aunque no asegura un incremento en el valor internacional de los granos. Los productores deben evaluar los costos financieros de retener la cosecha frente al beneficio fiscal proyectado para los próximos años.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/economia/campo/retenciones-2027-conviene-vender-la-cosecha-o-esperar-la-proxima-rebaja-nid01012027/",
+  "section": "nacional",
+  "published": "2027-01-01T10:30:00+00:00"
+ },
+ {
+  "title": "Validación científica de los propósitos de Año Nuevo",
+  "paragraph": "Diversas investigaciones respaldan la efectividad de establecer metas al inicio de un nuevo ciclo anual para modificar conductas a largo plazo. Los especialistas señalan que la planificación estructurada facilita la constancia y mejora la autogestión personal.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/espana/2027/01/01/la-ciencia-lo-confirma-los-propositos-de-ano-nuevo-tienen-mas-sentido-de-lo-que-crees-y-tienen-una-mala-reputacion-inmerecida/",
+  "section": "nacional",
+  "published": "2027-01-01T10:43:01+00:00"
+ },
+ {
+  "title": "Respuesta de Beijing al veto estadounidense de vehículos",
+  "paragraph": "El Ministerio de Comercio chino anunció que tomará medidas en respuesta a la legislación estadounidense que prohíbe la venta de automóviles del país asiático hasta 2042. Por el momento, las autoridades de Beijing no detallaron qué sanciones concretas aplicarán.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/america/mundo/2027/01/01/la-reaccion-de-beijing-ante-la-prohibicion-estadounidense-de-vender-autos-chinos-amenazas-pero-ninguna-medida-concreta/",
+  "section": "nacional",
+  "published": "2027-01-01T10:42:20+00:00"
+ },
+ {
+  "title": "Celebraciones de Año Nuevo en Pinamar",
+  "paragraph": "La ciudad balnearia recibió el año con eventos privados, reuniones masivas en la vía pública y propuestas gastronómicas diversas. El inicio de la temporada turística muestra niveles de consumo heterogéneos y expectativas moderadas por parte del sector comercial.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/sociedad/pinamar-recibio-el-ano-nuevo-con-cenas-privadas-fiestas-y-miles-de-personas-en-la-calle-nid01012027/",
+  "section": "nacional",
+  "published": "2027-01-01T10:38:04+00:00"
+ },
+ {
+  "title": "Perspectivas numerológicas para el nuevo ciclo",
+  "paragraph": "Las interpretaciones numerológicas para el año que comienza sugieren priorizar la paciencia, la reflexión y la reducción del ritmo cotidiano. Estas prácticas buscan fomentar el desarrollo personal y la toma de decisiones más conscientes durante el período.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/salud/ano-nuevo-como-aprovecharlo-al-maximo-segun-la-numerologia-nid01012027/",
+  "section": "nacional",
+  "published": "2027-01-01T10:36:00+00:00"
+ },
+ {
+  "title": "Aumentos de tarifas y servicios en enero de 2027",
+  "paragraph": "El primer mes del año registra incrementos en el transporte público, la medicina prepaga, los alquileres, los peajes y las tarifas de servicios energéticos. Estas actualizaciones impactan de manera directa en el costo de vida y en la planificación financiera de los hogares.",
+  "source": "Perfil",
+  "url": "https://www.perfil.com/economia/uno-por-uno-todos-los-aumentos-que-llegan-en-enero-de-2027-alsvY8h6fiL8",
+  "section": "caba",
+  "published": "2026-12-31T23:46:02+00:00"
+ },
+ {
+  "title": "Servicios porteños durante el fin de año",
+  "paragraph": "La Ciudad de Buenos Aires dispuso un esquema de funcionamiento reducido para el transporte, la recolección de residuos y la administración pública durante el 31 de diciembre y el 1° de enero. El operativo incluyó guardias esenciales en hospitales y áreas de emergencia para garantizar la atención básica.",
+  "source": "Perfil",
+  "url": "https://www.perfil.com/sociedad/fin-de-ano-en-la-ciudad-de-buenos-aires-los-festejos-los-servicios-afectados-y-como-funcionara-la-capital-durante-la-llegada-de-2027-aGP596i0lcUP",
+  "section": "caba",
+  "published": "2026-12-31T21:26:53+00:00"
+ }
+]
