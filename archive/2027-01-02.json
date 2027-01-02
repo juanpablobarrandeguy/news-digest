@@ -1,0 +1,186 @@
+[
+ {
+  "title": "SpaceX launches Grok 5 in beta",
+  "paragraph": "SpaceX has released Grok 5 in beta as its new flagship AI model focused on coding, engineering, and knowledge tasks. Independent testing shows performance gains over the previous version, narrowing the performance gap with leading competitors.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+  "section": "ai",
+  "published": "2027-01-01T16:01:51+00:00"
+ },
+ {
+  "title": "Anthropic shares user data with third party",
+  "paragraph": "Anthropic acknowledged that it unintentionally transmitted Claude chat titles and user location data to fraud prevention platform Sift for over two years. The company stated that the third party did not require the information and that the data sharing should not have occurred.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "section": "ai",
+  "published": "2027-01-01T16:56:47+00:00"
+ },
+ {
+  "title": "River AI trains model on limited hardware",
+  "paragraph": "Startup River AI has introduced River-1, a 2.66-trillion-parameter model trained by a small team in weeks using under $8 million in hardware. The company aims to challenge closed AI labs by demonstrating faster and more cost-effective training methods.",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+  "section": "ai",
+  "published": "2027-01-01T14:58:32+00:00"
+ },
+ {
+  "title": "OpenAI deletes local code data from Codex",
+  "paragraph": "OpenAI began removing over six months of local code changes mistakenly gathered by its Codex desktop application. The cleanup follows security findings that local files and credentials could be inadvertently transmitted.",
+  "source": "The New Stack",
+  "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+  "section": "ai",
+  "published": "2027-01-01T18:18:05+00:00"
+ },
+ {
+  "title": "Paud discloses AI voice recorder breach",
+  "paragraph": "Paud announced a data breach affecting its AI voice recording devices, allowing an unauthorized actor to access audio recordings, transcriptions, and summaries. The incident exposes private conversations collected by the popular standalone hardware.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "section": "ai",
+  "published": "2027-01-01T21:08:31+00:00"
+ },
+ {
+  "title": "Travis CI to shut down in 2027",
+  "paragraph": "The Travis CI team announced plans to discontinue its online continuous integration and deployment platform by June 30, 2027. The decision was attributed to significant shifts in the competitive landscape for developer tools.",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51150413",
+  "section": "tech",
+  "published": "2027-01-01T18:48:35+00:00"
+ },
+ {
+  "title": "Google increases Pixel 11 pricing",
+  "paragraph": "Google has raised prices across its Pixel 11 smartphone lineup, with increases reaching up to $350 depending on the model. The most significant price jumps affect the Pixel 11 Pro variants, particularly models with higher storage capacities.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+  "section": "tech",
+  "published": "2027-01-01T18:03:32+00:00"
+ },
+ {
+  "title": "Tech industry prepares for CES 2027",
+  "paragraph": "The technology industry is gathering in Las Vegas for the annual Consumer Electronics Show. The event will feature upcoming product demonstrations, experimental gadgets, and previews of new hardware from major manufacturers.",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+  "section": "tech",
+  "published": "2027-01-01T13:00:00+00:00"
+ },
+ {
+  "title": "Discussions on AI benchmarking flaws",
+  "paragraph": "Hacker News contributors discussed criticisms surrounding modern AI benchmarking methodologies. Commenters debated whether current evaluation metrics accurately reflect real-world utility or merely optimize for specific test conditions.",
+  "source": "Hacker News",
+  "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+  "section": "tech",
+  "published": "2027-01-02T05:49:21+00:00"
+ },
+ {
+  "title": "Unreleased StarCraft Ghost game restored",
+  "paragraph": "A largely complete version of StarCraft Ghost, the canceled tactical action game originally developed in the early 2000s, has been restored by enthusiasts. The project makes playable assets of the long-lost title available to the public.",
+  "source": "Hacker News",
+  "url": "https://ghost.hack.build",
+  "section": "tech",
+  "published": "2027-01-02T04:13:42+00:00"
+ },
+ {
+  "title": "Iran launches missiles following strikes",
+  "paragraph": "Iran fired missiles across the Middle East in retaliation for joint military strikes by the United States and Israel. The escalation has deepened regional uncertainty as political leaders navigate the ongoing conflict.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+  "section": "world",
+  "published": "2027-01-02T10:42:31+00:00"
+ },
+ {
+  "title": "Trump initiates military actions and conflicts",
+  "paragraph": "President Trump launched military campaigns in Cuba and Iran shortly before control of Congress shifts to Democrats. The actions have drawn scrutiny over military objectives and potential constitutional friction with lawmakers.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2027-01-02T03:28:53+00:00"
+ },
+ {
+  "title": "US and Israeli Airstrikes Target Cuba and Iran",
+  "paragraph": "The United States and Israel launched coordinated airstrikes against targets in Cuba and Iran, marking a significant escalation in military operations. The strikes on Cuba represent the first direct US military action against the island in decades and coincide with rising geopolitical tensions. This military activity highlights the aggressive foreign policy decisions pursued by the administration during its final months in office.",
+  "source": "Guardian World",
+  "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+  "section": "world",
+  "published": "2027-01-02T09:01:35+00:00"
+ },
+ {
+  "title": "US Deploys Major Munitions in Latest Iran Strikes",
+  "paragraph": "The United States military utilized its most powerful non-nuclear munition, known as the Mother of All Bombs, during recent joint operations with Israel against Iran. The strikes follow a series of escalating confrontations between the allied nations and Iranian military infrastructure. Analysts are monitoring the regional fallout and potential strategic consequences of deploying high-yield conventional weaponry in the ongoing conflict.",
+  "source": "BBC World",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "section": "world",
+  "published": "2027-01-02T09:33:32+00:00"
+ },
+ {
+  "title": "Turkish Investment Fund Collapse Halts Markets",
+  "paragraph": "The sudden collapse of Turkish investment funds wiped out $18 billion in investor capital, triggering a major financial investigation. Authorities allege the losses stem from a stock manipulation scheme involving financial regulators and members of the ruling party. The incident presents a substantial political and economic challenge for President Recep Tayyip Erdogan's administration as it seeks to restore market confidence.",
+  "source": "NYT World",
+  "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+  "section": "world",
+  "published": "2027-01-02T10:00:50+00:00"
+ },
+ {
+  "title": "Ofensiva militar conjunta de Estados Unidos e Israel contra Irán",
+  "paragraph": "Estados Unidos e Israel llevaron a cabo una serie de ataques coordinados con misiles, drones y aviones contra distintas ciudades de Irán, incluida su capital. Teherán respondió a la agresión con el lanzamiento de misiles propios. La ofensiva marca una escalada directa en el conflicto regional en curso.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/",
+  "section": "nacional",
+  "published": "2027-01-02T10:27:35+00:00"
+ },
+ {
+  "title": "Impacto de la ofensiva en Medio Oriente sobre el petróleo",
+  "paragraph": "La nueva ofensiva militar en Oriente Medio provocó un incremento inmediato en los precios internacionales del petróleo. Esta suba amenaza con encarecer los combustibles en el mercado europeo y complica la desaceleración de la inflación prevista para el próximo período.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/espana/2027/01/02/el-ataque-de-eeuu-a-iran-dispara-el-precio-del-petroleo-y-amenaza-con-encarecer-la-gasolina-y-el-gasoleo-en-espana/",
+  "section": "nacional",
+  "published": "2027-01-02T10:30:32+00:00"
+ },
+ {
+  "title": "Objetivo y estado de Mojtaba Khamenei tras el ataque",
+  "paragraph": "El ejército israelí confirmó que Mojtaba Khamenei fue el blanco principal de los bombardeos ejecutados en territorio iraní. Las autoridades castrenses señalaron que aún evalúan el impacto de la operación para determinar si el objetivo sobrevivió al ataque.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+  "section": "nacional",
+  "published": "2027-01-02T10:35:29+00:00"
+ },
+ {
+  "title": "Declaraciones del primer ministro israelí sobre Irán",
+  "paragraph": "El primer ministro de Israel, Gadi Eisenkot, defendió las acciones militares recientes al calificar al régimen iraní como una amenaza grave para la seguridad nacional. El mandatario emitió un mensaje dirigido a los adversarios del país en el marco del conflicto actual.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/el-mundo/el-mensaje-del-primer-ministro-de-israel-gadi-eisenkot-tras-la-nueva-ofensiva-contra-iran-nid01012027/",
+  "section": "nacional",
+  "published": "2027-01-02T10:23:36+00:00"
+ },
+ {
+  "title": "Inauguración de Playa Chic en Córdoba",
+  "paragraph": "La localidad cordobesa de Almafuerte habilitó un nuevo balneario denominado Playa Chic en su zona serrana. El espacio ofrece alternativas recreativas y eventos musicales al atardecer para atraer a los visitantes durante la temporada estival.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/salud/playa-chic-el-nuevo-balneario-con-aguas-frescas-y-transparentes-en-el-corazon-serrano-de-cordoba-nid02012027/",
+  "section": "nacional",
+  "published": "2027-01-02T10:39:00+00:00"
+ },
+ {
+  "title": "Inauguración del TramBus eléctrico en Buenos Aires",
+  "paragraph": "El Gobierno de la Ciudad de Buenos Aires puso en marcha el servicio de colectivos eléctricos conocido como TramBus a pesar de las objeciones y reportes técnicos previos. Conductores y organismos de control habían advertido sobre fallas operativas y riesgos de seguridad durante las pruebas piloto.",
+  "source": "elDiarioAR",
+  "url": "https://www.eldiarioar.com/politica/macri-inauguro-trambus-pesar-fallas-pruebas-previas-advertencias-seguridad_1_13767649.html",
+  "section": "caba",
+  "published": "2027-01-02T03:02:19+00:00"
+ },
+ {
+  "title": "Nuevas tarifas de transporte en el AMBA",
+  "paragraph": "Comenzó a regir un incremento del 3,5% en las tarifas de colectivos de jurisdicción porteña y en el servicio de subterráneos. Los servicios de ómnibus de gestión nacional no registraron modificaciones en esta etapa, mientras que las líneas provinciales aplicarán sus ajustes de forma escalonada.",
+  "source": "La Nación Sociedad",
+  "url": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/",
+  "section": "caba",
+  "published": "2027-01-01T15:25:15+00:00"
+ },
+ {
+  "title": "Agenda de recitales y festivales en Buenos Aires",
+  "paragraph": "La ciudad de Buenos Aires programó una amplia oferta de conciertos y festivales musicales para el mes de enero. La programación incluye presentaciones de artistas internacionales y ciclos al aire libre destinados a quienes permanecen en la capital durante el verano.",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/que-sale/enero-a-pura-musica-la-guia-de-recitales-y-festivales-para-quienes-se-quedan-en-buenos-aires-nid01012027/",
+  "section": "caba",
+  "published": "2027-01-02T09:58:59+00:00"
+ }
+]
